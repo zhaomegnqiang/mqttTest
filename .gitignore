@@ -1,0 +1,11 @@
+build/
+compile_commands.json
+
+# Local binaries
+mqtt_native
+mqtt_pub
+mqtt_sub
+
+# VS Code workspace cache
+.vscode/*.db
+.vscode/ipch/
